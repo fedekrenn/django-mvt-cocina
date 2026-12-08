@@ -17,3 +17,5 @@ staticfiles_build/
 
 # Notas personales locales
 TO-DO.txt
+
+.claude
